@@ -16,7 +16,7 @@ set $right l
 # Your preferred terminal emulator
 set $term ghostty
 # Your preferred application launcher
-set $menu rofi -show drun
+set $menu rofi -show drun -show-icons -icon-theme "Papirus"
 
 ### Output configuration
 #
