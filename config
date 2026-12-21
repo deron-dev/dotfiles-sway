@@ -239,3 +239,6 @@ bar {
 }
 
 include /etc/sway/config.d/*
+
+exec flameshot
+exec /usr/lib/mate-polkit/polkit-mate-authentication-agent-1
