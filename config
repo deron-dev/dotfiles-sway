@@ -258,5 +258,6 @@ exec_always {
 
 include /etc/sway/config.d/*
 
+exec keepassxc --minimized
 exec flameshot
 exec /usr/lib/mate-polkit/polkit-mate-authentication-agent-1
