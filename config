@@ -228,16 +228,16 @@ bindsym $mod+r mode "resize"
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
+    font FiraCode Nerd Font
     position top
-
-    # When the status_command prints a new line to stdout, swaybar updates.
-    # The default just shows the current date and time.
-    status_command while date +'%Y-%m-%d %X'; do sleep 1; done
-
+    status_command i3status-rs ~/.config/i3status/config.toml
     colors {
-        statusline #ffffff
-        background #323232
-        inactive_workspace #32323200 #32323200 #5c5c5c
+        background #000000
+        statusline #000000
+        focused_workspace #00ff00 #000000 #ffffff
+        active_workspace #333333 #333333 #ffffff
+        inactive_workspace #000000 #000000 #888888
+        urgent_workspace #ff0000 #ff0000 #ffffff
     }
 }
 
